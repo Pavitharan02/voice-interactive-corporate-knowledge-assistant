@@ -285,7 +285,7 @@ function App() {
           <div className="header-content">
             <div className="logo">
               <Sparkles className="logo-icon" />
-              <span className="logo-text">Personal Study Assistant</span>
+              <span className="logo-text">Voice-Interactive Corporate Knowledge Assistant </span>
             </div>
             <div className="header-controls">
               <button 
