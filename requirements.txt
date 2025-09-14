@@ -1,0 +1,17 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+openai-whisper==20231117
+gtts==2.4.0
+python-dotenv==1.0.0
+pydantic==2.5.0
+
+# RAG Dependencies
+langchain>=0.1.0,<0.3.0
+langchain-community>=0.0.10,<0.3.0
+faiss-cpu>=1.8.0
+sentence-transformers>=2.2.0
+pypdf>=4.0.0
+
+# Ollama for local LLM
+ollama>=0.1.7
